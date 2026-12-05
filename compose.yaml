@@ -1,0 +1,7 @@
+﻿services:
+  pad-dateaplication:
+    image: pad-dateaplication
+    build:
+      context: .
+      dockerfile: PAD-dateAplication/Dockerfile
+
