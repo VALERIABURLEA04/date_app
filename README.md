@@ -21,6 +21,18 @@ Open `PAD-dateAplication.sln` in Rider and run the **http** or **https** project
 
 The project targets .NET 10. The current MVC template includes SQL Server Identity configuration; this prototype does not use accounts or the database. Later work can add persisted invitations, a public share link, and server-side validation. GitHub Pages can host a static frontend, but any ASP.NET Core backend will need separate hosting.
 
+## Publish the interface on GitHub Pages
+
+`docs/` contains a static version of the invitation builder for GitHub Pages. Generate it again after editing the MVC interface:
+
+```powershell
+node scripts/build-pages.mjs
+```
+
+Commit and push the updated `docs/` files to `main`. In the GitHub repository, select **Settings → Pages → Build and deployment → Deploy from a branch → main → /docs → Save**. The project site will be `https://valeriaburlea04.github.io/date_app/`. A push that changes `docs/` triggers a new Pages deployment.
+
+GitHub Pages cannot run the ASP.NET Core API. The Pages version therefore shows the email settings as a demo and disables the send button. Email delivery works only when the ASP.NET Core app is running on a server with its Gmail settings configured.
+
 ## Set up Gmail sending
 
 The app uses `smtp.gmail.com` on port `587` with TLS. Gmail requires an account with [2-Step Verification and an App Password](https://support.google.com/mail/answer/185833?hl=en) for this SMTP login. The Gmail address is the sender and SMTP username. Do not put the App Password in `appsettings.json` or `launchSettings.json`.

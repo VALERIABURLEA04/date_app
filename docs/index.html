@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fffafc">
+  <title>Make a date invitation · Only Us</title>
+  <link rel="stylesheet" href="./css/site.css">
+  <script>window.ONLY_US_STATIC_DEMO = true;</script>
+  <script src="./js/site.js" defer></script>
+</head>
+<body>
+<div class="snowfield" aria-hidden="true"></div>
+<header class="site-header"><a class="wordmark" href="./" data-go="welcome">only<span>♥</span>us</a><span>A little invitation, made with love</span></header>
+<main class="app-shell">
+    <section class="step welcome" data-step="welcome" aria-labelledby="welcome-title">
+        <div class="welcome-art" aria-hidden="true"><div class="orbit"></div><div class="mini-phone"><div class="mini-notch"></div><div class="mini-note"><span>a note for you ♥</span><b>♥</b><strong>Will you go on a<br/>date with me?</strong><i>Yes, I'd love to!</i><small>Maybe later</small></div></div><span class="art-sparkle">✦</span></div>
+        <div class="welcome-copy"><span class="hearts">♥ &nbsp; ♥ &nbsp; ♥</span><h1 id="welcome-title">A date starts with <em>an invitation.</em></h1><div class="audience-tags"><span>for your girlfriend</span><span>for your boyfriend</span></div><p>Make a sweet, personal invite and share a little moment with someone special.</p><button class="button primary" type="button" data-go="recipient">Create an invitation ↗</button><small>Made for the butterflies in your stomach.</small></div>
+    </section>
+    <section class="step recipient" data-step="recipient" aria-labelledby="recipient-title" hidden><div class="progress"><span style="width:10%"></span><b style="left:10%">♥</b></div><div class="center-heading"><small>STEP 1 OF 7</small><h1 id="recipient-title">Who are you inviting<br/><em>on a date?</em></h1><p>Choose the person who will receive your little surprise.</p></div><div class="recipient-options"><button class="recipient-card" type="button" data-recipient="boyfriend" aria-pressed="false"><span class="avatar boy" aria-hidden="true">☺</span><strong>My boyfriend</strong><small>A note just for him</small></button><button class="recipient-card" type="button" data-recipient="girlfriend" aria-pressed="false"><span class="avatar girl" aria-hidden="true">☺</span><strong>My girlfriend</strong><small>A note just for her</small></button></div><nav class="step-nav"><button class="button back" type="button" data-go="welcome">← Back</button><button class="button primary" id="recipient-next" type="button" data-go="design" disabled>Next →</button></nav></section>
+    <section class="step editor" data-step="design" aria-labelledby="design-title" hidden><div class="progress"><span style="width:24%"></span><b style="left:24%">♥</b></div><div class="editor-grid"><div class="preview-column"><p class="preview-caption">Your changes appear here instantly ↘</p><div class="phone"><div class="phone-notch"></div><div class="invitation-card wavy" id="invitation-preview"><span class="preview-heart">♥</span><div class="preview-art" aria-hidden="true"><span>♡</span><b>♥</b><span>♡</span></div><strong>Will you go on a<br/>date with me?</strong><span class="preview-answer">Yes, I'd love to!</span><span class="preview-answer secondary">Maybe later</span></div></div></div><div class="editor-controls"><small class="step-label">STEP 2 OF 7</small><h1 id="design-title">Make it <em>yours.</em></h1><p class="section-intro">Choose the shape and color of your invitation card.</p><fieldset class="control-panel"><legend>Card shape <small>01</small></legend><div class="shape-options"><button class="shape-option" type="button" data-shape="rounded" aria-pressed="false"><span class="shape-sample rounded"></span>Rounded</button><button class="shape-option" type="button" data-shape="wavy" aria-pressed="true"><span class="shape-sample wavy"></span>Wavy</button></div></fieldset><fieldset class="control-panel"><legend>Color palette <small>02</small></legend><div class="color-options"><button class="color-option blush" type="button" data-color="blush" aria-label="Blush pink" aria-pressed="false"><span></span></button><button class="color-option rose" type="button" data-color="rose" aria-label="Rose pink" aria-pressed="true"><span></span></button><button class="color-option butter" type="button" data-color="butter" aria-label="Soft yellow" aria-pressed="false"><span></span></button><button class="color-option mint" type="button" data-color="mint" aria-label="Forest green" aria-pressed="false"><span></span></button><button class="color-option cherry" type="button" data-color="cherry" aria-label="Cherry red" aria-pressed="false"><span></span></button></div></fieldset><nav class="step-nav"><button class="button back" type="button" data-go="recipient">← Back</button><button class="button primary" type="button" data-go="opening">Next →</button></nav></div></div></section>
+    <section class="step editor" data-step="opening" aria-labelledby="opening-title" hidden>
+        <div class="progress"><span style="width:40%"></span><b style="left:40%">♥</b></div>
+        <div class="editor-grid">
+            <div class="preview-column">
+                <p class="preview-caption">Try the opening in the preview ↘</p>
+                <div class="phone opening-phone"><div class="phone-notch"></div>
+                    <div class="opening-preview" id="opening-preview">
+                        <button class="envelope" id="envelope-button" type="button" aria-label="Open preview envelope"><span class="envelope-flap"></span><span class="envelope-front"></span><span class="envelope-seal">♥</span></button>
+                        <form class="code-preview-form" id="code-preview-form" hidden>
+                            <label for="preview-code">Enter the secret code</label>
+                            <input id="preview-code" type="password" inputmode="numeric" autocomplete="off" maxlength="8" placeholder="4–8 digits" aria-describedby="code-preview-feedback" />
+                            <button class="button primary" type="submit">Unlock invitation</button>
+                            <p id="code-preview-feedback" role="status"></p>
+                        </form>
+                        <p id="opening-hint-display">Tap the envelope</p>
+                    </div>
+                </div>
+            </div>
+            <div class="editor-controls">
+                <small class="step-label">STEP 3 OF 7</small><h1 id="opening-title">How should it <em>open?</em></h1><p class="section-intro">Choose the first moment your special someone sees.</p>
+                <div class="reveal-options" role="group" aria-label="Opening style"><button type="button" data-opening="instant" aria-pressed="false"><span>✧</span>Open instantly</button><button type="button" data-opening="code" aria-pressed="false"><span>#</span>Secret code</button><button type="button" data-opening="wipe" aria-pressed="false"><span>◌</span>Wipe to reveal</button><button type="button" data-opening="envelope" aria-pressed="true"><span>✉</span>Envelope</button><button type="button" data-opening="timer" aria-pressed="false"><span>◷</span>Open at a set time</button></div>
+                <div class="code-panel" id="code-panel" hidden>
+                    <label for="secret-code">Set your secret code</label>
+                    <p>Choose 4–8 digits. The recipient will enter this code to open the invitation.</p>
+                    <div class="code-input-row"><input id="secret-code" type="password" inputmode="numeric" autocomplete="off" maxlength="8" placeholder="Enter 4–8 digits" aria-describedby="code-help" /><button id="toggle-secret-code" type="button" aria-label="Show secret code">Show</button></div>
+                    <small id="code-help" role="status">Enter at least 4 digits.</small>
+                </div>
+                <div class="hint-panel"><label for="opening-hint">A little hint <span>✉</span></label><p>Text shown before the invitation opens</p><textarea id="opening-hint" maxlength="80" rows="2" placeholder="Tap the envelope">Tap the envelope</textarea><small><span id="hint-count">16</span> / 80 characters</small></div>
+                <nav class="step-nav"><button class="button back" type="button" data-go="design">← Back</button><button class="button primary" id="opening-next" type="button" data-go="pictures">Next →</button></nav>
+            </div>
+        </div>
+    </section>
+    <section class="step editor" data-step="pictures" aria-labelledby="pictures-title" hidden>
+        <div class="progress"><span style="width:78%"></span><b style="left:78%">♥</b></div>
+        <div class="editor-grid">
+            <div class="preview-column"><p class="preview-caption">Your invitation preview updates as you choose ↘</p><div class="phone"><div class="phone-notch"></div><div class="invitation-card picture-preview-card" id="picture-preview-card"><span class="preview-heart">♥</span><img id="picture-preview-image" src="./images/heart.svg" alt="Selected invitation picture"/><strong>Will you go on a<br/>date with me?</strong><span class="preview-answer">Yes, I'd love to!</span><span class="preview-answer secondary">Maybe later</span></div></div></div>
+            <div class="editor-controls"><small class="step-label">STEP 4 OF 7</small><h1 id="pictures-title">Choose the <em>picture.</em></h1><p class="section-intro">Pick a picture for the invitation, or add your own.</p>
+                <div class="picture-panel"><div class="panel-heading">Invitation picture <small>01</small></div><div class="picture-options" role="group" aria-label="Invitation picture"><button type="button" class="picture-option" data-picture="heart" data-picture-screen="pictures" aria-label="Pink heart" aria-pressed="true"><img src="./images/heart.svg" alt=""/></button><button type="button" class="picture-option" data-picture="flowers" data-picture-screen="pictures" aria-label="Flowers" aria-pressed="false"><img src="./images/flowers.svg" alt=""/></button><button type="button" class="picture-option" data-picture="stars" data-picture-screen="pictures" aria-label="Moon and stars" aria-pressed="false"><img src="./images/stars.svg" alt=""/></button><button type="button" class="picture-option upload-tile" data-upload-trigger="pictures" aria-label="Upload your own picture">+<span>Your picture</span></button></div><label class="upload-drop" for="picture-upload"><span class="upload-symbol">↑</span><span><strong>Upload your own picture</strong><small>JPG, PNG, GIF or WebP · up to 7 MB</small></span></label><input class="file-input" id="picture-upload" type="file" accept="image/jpeg,image/png,image/gif,image/webp"/><p class="upload-feedback" id="picture-upload-feedback" role="status"></p></div>
+                <nav class="step-nav"><button class="button back" type="button" data-go="opening">← Back</button><button class="button primary" type="button" data-go="date">Next →</button></nav>
+            </div>
+        </div>
+    </section>
+    <section class="step editor" data-step="date" aria-labelledby="date-title" hidden>
+        <div class="progress"><span style="width:100%"></span><b style="left:100%">♥</b></div>
+        <div class="editor-grid">
+            <div class="preview-column"><p class="preview-caption">See how the date screen will look ↘</p><div class="phone"><div class="phone-notch"></div><div class="invitation-card date-preview-card" id="date-preview-card"><span class="preview-heart">♥</span><img id="date-preview-image" src="./images/heart.svg" alt="Selected date screen picture"/><strong id="date-preview-title">And so... when are you free?</strong><div class="preview-date-fields" id="preview-date-fields" hidden><span id="preview-date-value">Date</span><span id="preview-time-value">Time</span></div><span class="preview-answer" id="date-preview-button">Pick a date ♥</span></div></div></div>
+            <div class="editor-controls"><small class="step-label">STEP 5 OF 7</small><h1 id="date-title">Plan the <em>date.</em></h1><p class="section-intro">Choose the picture and wording for the date and time screen.</p>
+                <div class="picture-panel"><div class="panel-heading">Screen picture <small>01</small></div><div class="picture-options" role="group" aria-label="Date screen picture"><button type="button" class="picture-option" data-picture="heart" data-picture-screen="date" aria-label="Pink heart" aria-pressed="true"><img src="./images/heart.svg" alt=""/></button><button type="button" class="picture-option" data-picture="flowers" data-picture-screen="date" aria-label="Flowers" aria-pressed="false"><img src="./images/flowers.svg" alt=""/></button><button type="button" class="picture-option" data-picture="stars" data-picture-screen="date" aria-label="Moon and stars" aria-pressed="false"><img src="./images/stars.svg" alt=""/></button><button type="button" class="picture-option upload-tile" data-upload-trigger="date" aria-label="Upload your own picture">+<span>Your picture</span></button></div><label class="upload-drop" for="date-upload"><span class="upload-symbol">↑</span><span><strong>Upload your own picture</strong><small>JPG, PNG, GIF or WebP · up to 7 MB</small></span></label><input class="file-input" id="date-upload" type="file" accept="image/jpeg,image/png,image/gif,image/webp"/><p class="upload-feedback" id="date-upload-feedback" role="status"></p></div>
+                <div class="picture-panel wording-panel"><div class="panel-heading">Date and wording <small>02</small></div><div class="wording-fields"><fieldset class="schedule-choice"><legend>Who chooses the date and time?</legend><label><input type="radio" name="date-mode" value="recipient" checked/> Let them choose</label><label><input type="radio" name="date-mode" value="creator"/> I'll choose</label></fieldset><div class="date-fields" id="date-fields" hidden><label for="chosen-date">Date<input id="chosen-date" type="date"/></label><label for="chosen-time">Time<input id="chosen-time" type="time"/></label></div><label for="date-heading">Heading<textarea id="date-heading" rows="2" maxlength="140">And so... when are you free?</textarea></label><small class="field-counter"><span id="date-heading-count">28</span> / 140</small><label for="date-button-text">Button text<input id="date-button-text" type="text" maxlength="40" value="Pick a date ♥"/></label><small class="field-note">The button is a visual preview for now.</small></div></div>
+                <nav class="step-nav"><button class="button back" type="button" data-go="pictures">← Back</button><button class="button primary" type="button" data-go="choices">Next →</button></nav>
+            </div>
+        </div>
+    </section>
+    <section class="step editor" data-step="choices" aria-labelledby="choices-title" hidden>
+        <div class="progress"><span style="width:86%"></span><b style="left:86%">♥</b></div>
+        <div class="editor-grid">
+            <div class="preview-column"><p class="preview-caption">Try the choices in the preview ↘</p><div class="phone"><div class="phone-notch"></div><div class="invitation-card choice-preview-card"><span class="preview-heart">♥</span><strong id="choice-preview-heading">What sounds good?</strong><p id="choice-preview-subtitle">Pick what you feel like doing</p><div class="choice-preview-options" id="choice-preview-options"></div><p class="choice-selection-summary" id="choice-selection-summary" role="status">Choose an option above</p></div></div></div>
+            <div class="editor-controls"><small class="step-label">STEP 6 OF 7</small><h1 id="choices-title">Give them a <em>choice.</em></h1><p class="section-intro">Pick one category, then choose the options they will see. No holiday themes.</p>
+                <div class="choice-category-list" id="choice-category-list" role="group" aria-label="Choice category"></div>
+                <div class="choice-mode" role="group" aria-label="How many options can be selected?"><button type="button" data-choice-mode="single" aria-pressed="true">Choose one</button><button type="button" data-choice-mode="multiple" aria-pressed="false">Choose several</button></div>
+                <div class="picture-panel choice-panel"><div class="panel-heading">Choose your options <small>01</small></div><div class="choice-options" id="choice-options" role="group" aria-label="Choices"></div><p class="choice-panel-help">The chosen option stays visible and is highlighted in the phone preview.</p></div>
+                <div class="picture-panel wording-panel"><div class="panel-heading">Screen text <small>02</small></div><div class="wording-fields"><label for="choice-heading">Heading<input id="choice-heading" type="text" maxlength="100"/></label><label for="choice-subtitle">Short instruction<input id="choice-subtitle" type="text" maxlength="120"/></label></div></div>
+                <nav class="step-nav"><button class="button back" type="button" data-go="date">← Back</button><button class="button primary" id="choices-next" type="button" data-go="final">Next →</button></nav>
+            </div>
+        </div>
+    </section>
+    <section class="step editor" data-step="final" aria-labelledby="final-title" hidden>
+        <div class="progress"><span style="width:100%"></span><b style="left:100%">♥</b></div>
+        <div class="editor-grid">
+            <div class="preview-column"><p class="preview-caption">The last screen of your invitation ↘</p><div class="phone"><div class="phone-notch"></div><div class="invitation-card final-preview-card"><span class="preview-heart">♥</span><span class="final-preview-icon" id="final-preview-icon" aria-hidden="true">♥</span><strong id="final-preview-heading">It's a date!</strong><p id="final-preview-description"></p></div></div></div>
+            <div class="editor-controls"><small class="step-label">STEP 7 OF 7</small><h1 id="final-title">The final <em>touch.</em></h1><p class="section-intro">Write the last message they will see after choosing.</p>
+                <div class="picture-panel wording-panel"><div class="panel-heading">Final screen text <small>01</small></div><div class="wording-fields"><label for="final-heading">Heading<textarea id="final-heading" rows="2" maxlength="140">It's a date!</textarea></label><label for="final-description">Description<textarea id="final-description" rows="4" maxlength="500">See you on {date} at {time}. We'll enjoy {choice} together ♥</textarea></label><small class="field-note">Use {date}, {time} and {choice} to insert your selections automatically.</small></div></div>
+                <div class="picture-panel wording-panel"><div class="panel-heading">Send by email <small>02</small></div><div class="wording-fields"><label for="recipient-email">Their email address<input id="recipient-email" type="email" autocomplete="email" placeholder="someone@example.com" required/></label><p class="email-explainer">The invitation will be sent from the website when its email service is configured.</p></div></div>
+                <nav class="step-nav"><button class="button back" type="button" data-go="choices">← Back</button><button class="button primary" id="prepare-email" type="button">Send invitation ♥</button></nav><p class="email-feedback" id="email-feedback" role="status"></p>
+            </div>
+        </div>
+    </section>
+</main>
+
+</body>
+</html>

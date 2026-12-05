@@ -160,6 +160,11 @@
     renderDatePreview();
     renderChoicePanel();
     renderFinal();
+    if (window.ONLY_US_STATIC_DEMO) {
+      $('.email-explainer').textContent = 'GitHub Pages shows the invitation preview. Email sending needs the ASP.NET backend on a separate server.';
+      $('#prepare-email').disabled = true;
+      $('#prepare-email').textContent = 'Email needs backend';
+    }
   }
   function go(step) {
     if (!steps.includes(step) || (step === 'design' && !state.recipient) || (step === 'pictures' && state.opening === 'code' && !validCode())) return;
@@ -257,6 +262,7 @@
   }
   $('#recipient-email').addEventListener('input', event => { state.recipientEmail = event.target.value.trim(); save(); $('#email-feedback').textContent = ''; });
   async function sendInvitationEmail() {
+    if (window.ONLY_US_STATIC_DEMO) return;
     const email = $('#recipient-email');
     if (!email.reportValidity()) { $('#email-feedback').textContent = 'Enter a valid email address first.'; return; }
     const button = $('#prepare-email');
